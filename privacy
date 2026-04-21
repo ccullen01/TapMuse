@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TapMuse Privacy Policy | 隐私政策</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.9;
+            color: #1d1d1f;
+            background-color: #f5f5f7;
+            min-height: 100vh;
+        }
+        .lang-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            display: flex;
+            background: #fff;
+            border-radius: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .lang-btn {
+            padding: 10px 20px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            color: #666;
+        }
+        .lang-btn.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+        }
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 60px 25px 80px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+        .header .subtitle {
+            font-size: 14px;
+            color: #86868b;
+        }
+        .content {
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+        }
+        .intro {
+            font-size: 15px;
+            color: #515154;
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        h2 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin: 35px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+            display: inline-block;
+        }
+        h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #333;
+            margin: 20px 0 10px;
+        }
+        p {
+            font-size: 14px;
+            color: #515154;
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+        ul {
+            margin: 10px 0 15px 20px;
+        }
+        li {
+            font-size: 14px;
+            color: #515154;
+            margin-bottom: 8px;
+            padding-left: 5px;
+        }
+        .highlight-box {
+            background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+            border-left: 4px solid #667eea;
+            padding: 18px 22px;
+            border-radius: 0 12px 12px 0;
+            margin: 20px 0;
+        }
+        .highlight-box .title {
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        .highlight-box p {
+            margin-bottom: 8px;
+        }
+        .highlight-box ul {
+            margin-top: 10px;
+            margin-bottom: 0;
+        }
+        .disclaimer-box {
+            background: linear-gradient(135deg, #fff5f5 0%, #fff0f0 100%);
+            border: 1px solid #fed7d7;
+            border-radius: 12px;
+            padding: 20px 22px;
+            margin: 25px 0;
+        }
+        .disclaimer-box p {
+            font-weight: 500;
+            color: #c53030;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid #e5e5e5;
+        }
+        .footer p {
+            text-align: center;
+            color: #86868b;
+            font-size: 13px;
+        }
+        .footer .brand {
+            font-weight: 600;
+            color: #667eea;
+        }
+        
+        [data-lang="zh"] .en { display: none; }
+        [data-lang="en"] .zh { display: none; }
+        [data-lang="en"] h1::before { content: "TapMuse "; }
+        [data-lang="zh"] h1::before { content: ""; }
+        
+        @media (max-width: 600px) {
+            .container { padding: 50px 15px 60px; }
+            .content { padding: 25px 20px; }
+            .header h1 { font-size: 26px; }
+            h2 { font-size: 16px; }
+            .lang-toggle { top: 15px; right: 15px; }
+            .lang-btn { padding: 8px 15px; font-size: 13px; }
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #1c1c1e;
+                color: #f5f5f7;
+            }
+            .lang-toggle {
+                background: #2c2c2e;
+            }
+            .lang-btn {
+                color: #a1a1a6;
+            }
+            .lang-btn.active {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: #fff;
+            }
+            .content {
+                background: #2c2c2e;
+                box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            }
+            .intro, p, li {
+                color: #e5e5e7;
+            }
+            h2 {
+                color: #f5f5f7;
+                border-color: #667eea;
+            }
+            h3 {
+                color: #e5e5e7;
+            }
+            .highlight-box {
+                background: linear-gradient(135deg, #2a2a3c 0%, #252535 100%);
+                border-color: #667eea;
+            }
+            .highlight-box .title {
+                color: #a5b4fc;
+            }
+            .disclaimer-box {
+                background: linear-gradient(135deg, #3d1f1f 0%, #351a1a 100%);
+                border-color: #7f1d1d;
+            }
+            .disclaimer-box p {
+                color: #fca5a5;
+            }
+            .footer {
+                border-color: #3a3a3c;
+            }
+            .footer p {
+                color: #86868b;
+            }
+        }
+    </style>
+</head>
+<body data-lang="zh">
+    
+    <div class="lang-toggle">
+        <button class="lang-btn active" onclick="switchLang('zh')">中文</button>
+        <button class="lang-btn" onclick="switchLang('en')">EN</button>
+    </div>
+    
+    <div class="container">
+        <div class="header">
+            <h1>隐私政策</h1>
+            <p class="subtitle">Privacy Policy</p>
+        </div>
+        
+        <div class="content">
+            <!-- Section 1 -->
+            <p class="intro zh">TapMuse（"我们"、"我们的"或"TapMuse"）非常重视您的隐私。本隐私政策旨在帮助您了解我们如何收集、使用、存储和保护您的信息。</p>
+            <p class="intro en">TapMuse ("we", "our", or "TapMuse") respects your privacy. This Privacy Policy helps you understand how we collect, use, store, and protect your information.</p>
+            
+            <!-- Section 2 -->
+            <h2 class="zh">一、信息收集</h2>
+            <h2 class="en">1. Information Collection</h2>
+            
+            <p class="zh">TapMuse 是一款专注于冥想和计数的工具。我们承诺最小化数据收集原则。</p>
+            <p class="en">TapMuse is a meditation and counting app. We adhere to the principle of minimal data collection.</p>
+            
+            <h3 class="zh">1.1 本地存储的数据</h3>
+            <h3 class="en">1.1 Locally Stored Data</h3>
+            
+            <p class="zh">当您使用 TapMuse 时，以下数据仅存储在您的设备本地：</p>
+            <p class="en">When you use TapMuse, the following data is stored exclusively on your device:</p>
+            
+            <ul class="zh">
+                <li>冥想会话记录（开始时间、结束时间、总点击数）</li>
+                <li>计数会话记录（点击次数、时间戳）</li>
+                <li>App 设置偏好（主题、语言、振动反馈开关）</li>
+            </ul>
+            <ul class="en">
+                <li>Meditation session records (start time, end time, total taps)</li>
+                <li>Count session records (tap count, timestamps)</li>
+                <li>App preferences (theme, language, haptic feedback toggle)</li>
+            </ul>
+            
+            <p class="zh"><strong>重要声明：</strong>上述数据不会上传至我们的任何服务器，也不会传输至任何第三方。</p>
+            <p class="en"><strong>Important:</strong> This data is never uploaded to our servers or transmitted to any third parties.</p>
+            
+            <h3 class="zh">1.2 Apple Health 数据</h3>
+            <h3 class="en">1.2 Apple Health Data</h3>
+            
+            <p class="zh">如果您选择将 TapMuse 与 Apple Health 集成，我们仅同步以下信息：</p>
+            <p class="en">If you choose to integrate TapMuse with Apple Health, we only sync the following information:</p>
+            
+            <ul class="zh">
+                <li>冥想开始时间</li>
+                <li>冥想结束时间</li>
+                <li>冥想时长</li>
+            </ul>
+            <ul class="en">
+                <li>Meditation start time</li>
+                <li>Meditation end time</li>
+                <li>Meditation duration</li>
+            </ul>
+            
+            <h3 class="zh">1.3 我们不收集的内容</h3>
+            <h3 class="en">1.3 What We Don't Collect</h3>
+            
+            <p class="zh">TapMuse 不会收集：</p>
+            <p class="en">TapMuse does not collect:</p>
+            
+            <ul class="zh">
+                <li>您的姓名、邮箱地址或电话号码</li>
+                <li>您的精确位置信息</li>
+                <li>您的设备标识符（如 IDFA）</li>
+                <li>任何用于追踪或广告目的的数据</li>
+            </ul>
+            <ul class="en">
+                <li>Your name, email address, or phone number</li>
+                <li>Your precise location information</li>
+                <li>Your device identifiers (such as IDFA)</li>
+                <li>Any data used for tracking or advertising purposes</li>
+            </ul>
+            
+            <!-- Section 3 -->
+            <h2 class="zh">二、数据使用</h2>
+            <h2 class="en">2. Data Use</h2>
+            
+            <p class="zh">存储在您设备上的数据仅用于：</p>
+            <p class="en">Data stored on your device is used only for:</p>
+            
+            <ul class="zh">
+                <li>显示您的冥想/计数历史记录</li>
+                <li>计算统计数据（如总时长、平均频率）</li>
+                <li>同步至 Apple Health（仅当您授权时）</li>
+                <li>保存您的个性化设置</li>
+            </ul>
+            <ul class="en">
+                <li>Displaying your meditation/counting history</li>
+                <li>Calculating statistics (total duration, average frequency)</li>
+                <li>Syncing with Apple Health (only when you authorize)</li>
+                <li>Saving your personalized settings</li>
+            </ul>
+            
+            <!-- Section 4 -->
+            <h2 class="zh">三、数据存储与安全</h2>
+            <h2 class="en">3. Data Storage and Security</h2>
+            
+            <p class="zh">所有会话数据通过 iOS 系统标准加密存储在您的设备本地。我们采用行业标准的安全措施保护您的数据不被未授权访问。</p>
+            <p class="en">All session data is stored locally on your device using iOS standard encryption. We employ industry-standard security measures to protect your data from unauthorized access.</p>
+            
+            <!-- Section 5 -->
+            <h2 class="zh">四、Apple Health 集成</h2>
+            <h2 class="en">4. Apple Health Integration</h2>
+            
+            <div class="highlight-box">
+                <div class="title zh">数据同步说明</div>
+                <div class="title en">Data Sync Explanation</div>
+                
+                <p class="zh">当您在 TapMuse 中开启 Apple Health 同步功能时：</p>
+                <p class="en">When you enable Apple Health sync in TapMuse:</p>
+                
+                <ul class="zh">
+                    <li>数据将写入 Apple Health 的「正念训练」类别</li>
+                    <li>同步内容仅包含时间戳和时长</li>
+                    <li>您随时可在 iPhone「设置 > 隐私与安全性 > 健康」中撤销访问权限</li>
+                </ul>
+                <ul class="en">
+                    <li>Data is written to Apple Health's "Mindful Sessions" category</li>
+                    <li>Synced content includes only timestamps and duration</li>
+                    <li>You can revoke access anytime in iPhone Settings > Privacy & Security > Health</li>
+                </ul>
+            </div>
+            
+            <!-- Section 6 -->
+            <h2 class="zh">五、数据共享</h2>
+            <h2 class="en">5. Data Sharing</h2>
+            
+            <p class="zh">我们承诺：</p>
+            <p class="en">We pledge:</p>
+            
+            <ul class="zh">
+                <li>不会将您的任何数据出售给广告商或数据经纪商</li>
+                <li>不会与任何第三方共享您的个人数据</li>
+                <li>不会使用您的数据构建用户画像或进行行为分析</li>
+            </ul>
+            <ul class="en">
+                <li>Never selling your data to advertisers or data brokers</li>
+                <li>Never sharing your personal data with any third party</li>
+                <li>Never using your data for user profiling or behavioral analysis</li>
+            </ul>
+            
+            <!-- Section 7 -->
+            <h2 class="zh">六、您的权利</h2>
+            <h2 class="en">6. Your Rights</h2>
+            
+            <p class="zh">作为 TapMuse 用户，您有权：</p>
+            <p class="en">As a TapMuse user, you have the right to:</p>
+            
+            <ul class="zh">
+                <li>随时删除设备上的所有数据（通过卸载 App 或在 iOS 设置中清除数据）</li>
+                <li>随时撤销 Apple Health 访问权限</li>
+                <li>联系我们咨询隐私相关问题</li>
+            </ul>
+            <ul class="en">
+                <li>Delete all data on your device at any time (by uninstalling the app or clearing data in iOS settings)</li>
+                <li>Revoke Apple Health access at any time</li>
+                <li>Contact us for any privacy-related questions</li>
+            </ul>
+            
+            <!-- Section 8 -->
+            <h2 class="zh">七、儿童隐私</h2>
+            <h2 class="en">7. Children's Privacy</h2>
+            
+            <p class="zh">TapMuse 不面向13岁以下儿童，我们不会故意收集儿童的任何个人信息。</p>
+            <p class="en">TapMuse is not intended for children under 13. We do not knowingly collect personal information from children.</p>
+            
+            <!-- Section 9 -->
+            <h2 class="zh">八、本隐私政策的变更</h2>
+            <h2 class="en">8. Changes to This Privacy Policy</h2>
+            
+            <p class="zh">如果我们更新本隐私政策，将通过 App Store 发布新版本通知您。建议您定期查阅以了解最新信息。</p>
+            <p class="en">If we update this Privacy Policy, we will notify you through the App Store. We recommend reviewing it periodically for the latest information.</p>
+            
+            <!-- Section 10 -->
+            <h2 class="zh">九、医疗免责声明</h2>
+            <h2 class="en">9. Medical Disclaimer</h2>
+            
+            <div class="disclaimer-box">
+                <p class="zh"><strong>TapMuse 是一款用于记录冥想和计数的工具，不能替代专业的医疗建议、诊断或治疗。</strong></p>
+                <p class="en"><strong>TapMuse is a tool for recording meditation and counting. It cannot replace professional medical advice, diagnosis, or treatment.</strong></p>
+                <p class="zh">如您正在经历失眠、焦虑、压力等健康问题，请咨询医疗专业人士。TapMuse 不适用于诊断或治疗任何疾病或健康状况。</p>
+                <p class="en">If you are experiencing health issues such as insomnia, anxiety, or stress, please consult a medical professional. TapMuse is not intended for diagnosing or treating any medical conditions.</p>
+            </div>
+            
+            <!-- Section 11 -->
+            <h2 class="zh">十、联系我们</h2>
+            <h2 class="en">10. Contact Us</h2>
+            
+            <p class="zh">如果您对本隐私政策有任何疑问或顾虑，请通过 App Store Connect 联系开发者。</p>
+            <p class="en">If you have any questions or concerns about this Privacy Policy, please contact the developer through App Store Connect.</p>
+            
+            <div class="footer">
+                <p><span class="brand">TapMuse</span> <span class="zh">— 用最简单的动作，找回内心的平静</span><span class="en">— Find inner peace through the simplest gesture</span></p>
+                <p>© 2026 TapMuse. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function switchLang(lang) {
+            document.body.setAttribute('data-lang', lang);
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+            
+            // Save preference
+            localStorage.setItem('tapmusePrivacyLang', lang);
+        }
+        
+        // Load saved preference
+        const savedLang = localStorage.getItem('tapmusePrivacyLang');
+        if (savedLang) {
+            switchLang(savedLang);
+            document.querySelector(`.lang-btn[onclick="switchLang('${savedLang}')"]`).classList.add('active');
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                if (btn.getAttribute('onclick') !== `switchLang('${savedLang}')`) {
+                    btn.classList.remove('active');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
